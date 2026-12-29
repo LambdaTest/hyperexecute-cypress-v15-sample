@@ -10,12 +10,12 @@ context('Misc', () => {
 
     // cy.end is useful when you want to end a chain of commands
     // and force Cypress to re-query from the root element
-    cy.get('.misc-table').within(() => {
+    cy.get('.misc-form').within(() => {
       // ends the current chain and yields null
-      cy.contains('Cheryl').click().end()
+      cy.get('#name').click().end()
 
-      // queries the entire table again
-      cy.contains('Charles').click()
+      // queries the entire form again
+      cy.get('#description').click()
     })
   })
 
@@ -62,7 +62,7 @@ context('Misc', () => {
         .its('stderr').should('be.empty')
 
       cy.exec('pwd')
-        .its('code').should('eq', 0)
+        .its('exitCode').should('eq', 0)
     }
   })
 
