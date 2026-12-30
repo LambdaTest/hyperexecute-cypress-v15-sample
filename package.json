@@ -16,6 +16,7 @@
   "dependencies": {
     "cypress": "15.21.2",
     "mochawesome": "^7.1.4",
-    "cypress-multi-reporters": "^2.0.5"
+    "cypress-multi-reporters": "^2.0.5",
+    "lambdatest-cypress-cli": "3.0.53"
   }
 }
