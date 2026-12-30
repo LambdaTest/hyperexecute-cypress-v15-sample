@@ -14,7 +14,6 @@ cypressOps:
 
 pre:
   - npm install
-  - npm i lambdatest-cypress-cli
 
 matrix:
   os: [mac]
