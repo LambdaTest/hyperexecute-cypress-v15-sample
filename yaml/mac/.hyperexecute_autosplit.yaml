@@ -17,7 +17,6 @@ cypressOps:
 
 pre:
   - npm install
-  - npm i lambdatest-cypress-cli
 
 testDiscovery:
   mode: static
