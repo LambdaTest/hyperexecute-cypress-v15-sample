@@ -14,10 +14,9 @@
   "author": "Asad Ahmad",
   "license": "ISC",
   "dependencies": {
-    "@reportportal/agent-js-cypress": "^5.5.2",
-    "cypress": "15.8.2",
-    "reportportal-js-client": "^2.2.1",
+    "cypress": "15.21.2",
     "mochawesome": "^7.1.4",
-    "cypress-multi-reporters": "^2.0.5"
+    "cypress-multi-reporters": "^2.0.5",
+    "lambdatest-cypress-cli": "3.0.53"
   }
 }
